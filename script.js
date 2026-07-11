@@ -506,7 +506,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // TELEGRAM BOT
             // ==========================
             const BOT_TOKEN = "8846070621:AAFj3zhYAcrK3EAOuUVd-2hJz0rdbzVJB_w";
-            const CHAT_ID = "8846070621";
+            const CHAT_ID = "-5323426755";
 
             const status =
                 attendance.value === "yes"
